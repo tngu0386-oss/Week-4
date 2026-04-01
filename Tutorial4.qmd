@@ -16,8 +16,6 @@ ggplot(penguins, aes(x = flipper_length_mm, y = body_mass_g, color = species)) +
   theme_minimal()
 ```
 
-You can add options to executable code like this
-
 ```{r}
 #| label: tbl-penguin-summary
 #| tbl-cap: "Mean body mass of penguins by species and sex."
@@ -30,6 +28,10 @@ penguins |>
   knitr::kable()
 ```
 
-```{r}
+##References
 
-```
+add title in the reference.bib and then do like the below:
+
+this data is from [@penguins_data]
+
+@penguins_data argues that
